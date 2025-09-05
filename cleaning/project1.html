@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    *{
+  font-family: 'Roboto', sans-serif;
+}
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#0056B3;
+    padding: 10px 20px;
+    color: black;
+    position: relative;
+    flex-wrap: wrap; 
+}
+
+/* Logo */
+.logo {
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Style the logo image */
+.navbar a img {
+  width: 200px; /* Set a specific width */
+  height: auto; /* Maintain the aspect ratio */
+  display: block; /* Make the image a block-level element for better control */
+}
+
+/* For better responsiveness on smaller screens */
+@media (max-width: 768px) {
+  .navbar a img {
+    width: 120px;
+  }
+}
+/* Nav Links - Center Alignment */
+.nav-links {
+    display: flex;
+    list-style: none;
+    flex-grow: 1; /* Allows links to take up available space */
+    justify-content: center;
+    padding: 0 20px; /* Add some padding on wider screens */
+}
+
+.nav-links li a {
+    color: black;
+    text-decoration: none;
+    font-size: 1.4rem;
+    padding: 14px 16px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    
+    color:white;
+}
+
+/* Right side icons and search box */
+.nav-icons {
+    display: flex;
+    align-items: center;
+}
+
+/* Search Box Styling */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    width:200px;
+    height: 30px;
+    margin-right: 15px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    color: grey;
+    outline: none;
+    padding-left: 5px;
+    width: 120px;
+    transition: width 0.3s ease-in-out;
+}
+
+.search-box input::placeholder {
+    color: #ccc;
+}
+
+.search-icon {
+    color: black;
+    padding-left:50px;
+   
+}
+
+.icon-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+/* Hamburger menu icon for mobile */
+.menu-icon {
+    display: none;
+    color:black;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* --- Responsive Behavior --- */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background-color: #444;
+    }
+
+    .nav-links.responsive {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-top: 1px solid #575757;
+    }
+    
+    .nav-links li:first-child {
+        border-top: none;
+    }
+
+    .nav-icons {
+        margin-left: auto;
+    }
+
+    .menu-icon {
+        display: block;
+        order: 1;
+    }
+
+    .search-box {
+        margin-right: 10px;
+    }
+
+    .search-box input {
+        width: 80px;
+    }
+}
+/* Full-screen container using Flexbox */
+.full-screen-container {
+    /* Set the container to take the full viewport width and height */
+    width: 100%;
+    height: 500px; 
+    
+    /* Add the background image properties */
+    background-image: url('images/pr1.jpg'); /* Replace with your image URL */
+    background-position: center center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+    background-size: cover; /* Scale the image to cover the entire container */
+    
+    /* Use Flexbox for centering the content */
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: flex-end; /* Align content to the bottom of the container */
+    align-items: center; /* Center content horizontally */
+    
+    /* Add some padding to prevent the text from touching the edges */
+    padding-bottom: 20px; 
+    border-radius: 30px;
+    
+    /* Add a dark overlay for better text readability */
+    position: relative;
+}
+
+
+.centered-paragraph {
+    /* Ensure the text is above the overlay */
+    position: relative;
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    max-width: 80%; /* Ensure text doesn't get too wide on large screens */
+    margin: 20px;
+    font-weight: bold;
+   
+}
+
+/* Adjust font size for smaller screens to maintain readability */
+@media (max-width: 768px) {
+    .centered-paragraph {
+        font-size: 1.2rem;
+    }
+}
+/*title-container*/
+.title-container {
+    max-width: 1800px; /* Limit container width for readability on large screens */
+    padding: 20px;
+    border-radius: 8px;
+    margin:0 auto;
+    margin: 20px; /* Add some margin for spacing on smaller screens */
+}
+
+h1 {
+    font-size: 1.8em; /* Responsive font size for title */
+    color:black;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.4rem; /* Responsive font size for paragraph */
+    line-height: 1.6;
+    color: black;
+    text-align: center;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    p {
+        font-size: 1em;
+    }
+    .title-container {
+        margin: 10px; /* Adjust margin for smaller screens */
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    p {
+        font-size: 0.9em;
+    }
+    .title-container {
+        margin: 5px;
+        padding: 10px;
+    }
+}
+.container {
+  display: flex; /* Enables Flexbox layout */
+  flex-wrap: wrap; /* Allows columns to wrap to the next line on smaller screens */
+  justify-content: space-around; /* Distributes space evenly around items */
+  padding: 20px;
+}
+
+.column {
+  flex: 1 1 18%; /* Flex-grow, flex-shrink, flex-basis: Allows columns to grow/shrink and sets a base width */
+  min-width: 200px; /* Minimum width for each column before wrapping */
+  margin: 10px;
+  padding: 15px;
+  text-align: center;
+  box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+}
+
+.title {
+  font-size: 1.8em;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  color: black;
+}
+
+/* Media query for smaller screens (e.g., mobile) */
+@media (max-width: 768px) {
+  .column {
+    flex: 1 1 45%; /* Two columns per row on screens up to 768px wide */
+  }
+}
+
+/* Media query for very small screens (e.g., narrow mobile) */
+@media (max-width: 480px) {
+  .column {
+    flex: 1 1 90%; /* One column per row on screens up to 480px wide */
+  }
+}
+/*container1*/
+/* Main container styling */
+.container-1 {
+    display: flex; /* Enables flexbox for flexible alignment */
+    flex-wrap: wrap; /* Allows items to wrap to a new line on smaller screens */
+    justify-content: center; /* Centers items horizontally */
+    align-items: flex-start; /* Aligns items to the top of the container */
+    gap: 20px; /* Provides spacing between the flex items */
+    max-width: 1200px; /* Limits the container's max width */
+    width: 90%; /* Ensures the container is responsive */
+    padding: 20px;
+    margin:0 auto;
+}
+
+/* Styling for each item (title and image) */
+.item {
+    display: flex;
+    flex-direction: column; /* Stacks title and image vertically */
+    align-items: center; /* Centers items horizontally within the column */
+    text-align: center; /* Ensures the title is centered */
+    padding: 20px;
+    border-radius: 20px;
+    flex: 1 1 45%; /* Allows items to grow/shrink, taking up 45% of width */
+    min-width: 300px; /* Prevents items from getting too narrow */
+}
+
+/* Title styling */
+.item h3 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    color: black;
+}
+
+/* Image styling for responsiveness */
+.item img {
+    max-width: 100%; /* Ensures images don't overflow their container */
+    height: auto; /* Maintains the image's aspect ratio */
+    border-radius: 25px;
+}
+
+/* Media query for smaller screens, if needed for fine-tuning */
+@media screen and (max-width: 650px) {
+    .container-1 {
+        flex-direction: column; /* Force items to stack vertically on smaller screens */
+    }
+    
+    .item {
+        flex: 1 1 100%; /* Items take up the full width of the container */
+    }
+}
+/*container-2*/
+.container-2 {
+    display: flex; /* Enables flexbox for the main container */
+    flex-direction: row; /* Arranges items side-by-side by default */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Centers items vertically */
+    gap: 40px; /* Space between the left and right sides */
+    max-width: 1600px;
+    margin: 20px auto; /* Centers the container on the page */
+    padding: 60px; 
+    border-radius: 8px;
+   
+}
+
+.left-side {
+    flex: 1; /* Allows the left side to grow and take up available space */
+    padding: 20px;
+    text-align: left;
+}
+
+.left-side h1 {
+    font-size: 2.5rem;
+    color: black;
+    font-weight: 900;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.left-side p {
+    font-size: 1.6rem;
+    color: black;
+    text-align: left;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.right-side {
+    flex: 1; /* Allows the right side to grow equally with the left */
+    padding: 20px;
+}
+
+.image-column1 {
+    display: flex;
+    flex-direction: row; /* Stacks the two images vertically */
+    gap: 20px; /* Provides equal spacing between the images */
+}
+
+.image-column1 img {
+    width: 70%; /* Makes images fill the width of their container */
+    height: auto;
+    border-radius: 20px;
+    display: block; /* Removes any extra spacing under the images */
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 768px) {
+    .container-2 {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+
+    .left-side, .right-side {
+        padding: 10px;
+    }
+}
+/* Main container for the layout */
+.container-3 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+/* Styling for each column */
+.column {
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1; /* Distributes available space equally among columns */
+    min-width: 300px; /* Ensures columns don't get too narrow */
+}
+
+/* Specific styling for the center column, which acts as a spacer */
+.center-col {
+    background-color: transparent;
+    box-shadow: none;
+    flex-grow: 0.5; /* Makes the center column narrower */
+    min-width: 50px;
+}
+
+/* Center the title within each column */
+.centered-title {
+    text-align: center;
+    margin-top: 0;
+    font-size: 1.5em;
+    color: black;
+}
+
+/* Style for the ordered list */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+    font-size: 1.4rem;
+    color:black;
+    text-align:left;
+
+}
+
+/* --- Responsive Design with Media Queries --- */
+
+/* On smaller screens, stack the columns vertically */
+@media (max-width: 768px) {
+    .container-3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .column {
+        width: 100%; /* Columns take up the full width */
+        margin-bottom: 20px;
+    }
+    
+    .center-col {
+        display: none; /* Hide the center spacer column on small screens */
+    }
+}
+/* Container for the entire section */
+.container-4 {
+    display: flex;
+    flex-direction: row; /* Default layout is side-by-side on larger screens */
+    width: 90%;
+    margin: 40px auto;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Styles for the left column (text content) */
+.left-column {
+    flex: 1; /* Take up remaining space */
+    display: flex;
+    align-items: center; /* Vertically center content */
+    justify-content: center; /* Horizontally center content */
+    padding: 2rem;
+    box-sizing: border-box;
+    text-align: center; /* Center the text inside the wrapper */
+}
+
+/* Wrapper for title and paragraph to handle centering */
+.content-wrapper {
+    max-width: 80%;
+}
+
+.left-column h1 {
+    font-size: 2.5rem;
+    color: black;
+    margin-bottom: 1rem;
+}
+
+.left-column p {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: black;
+}
+
+/* Styles for the right column (image) */
+.right-column {
+    flex: 1; /* Take up remaining space */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Ensure image doesn't overflow */
+}
+
+.right-column img {
+    max-width: 100%; /* Make the image responsive */
+    height: auto;
+    display: block;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+    .container-4 {
+        flex-direction: column; /* Stack columns vertically on mobile */
+    }
+
+    .left-column,
+    .right-column {
+        flex: auto; /* Allow columns to take full width */
+    }
+
+    .left-column {
+        padding: 2rem 1rem;
+    }
+
+    .right-column img {
+        width: 100%;
+        max-height: 400px; /* Constrain image height on mobile */
+        object-fit: cover; /* Crop image to fit */
+    }
+}
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line on smaller screens */
+
+    max-width: 1800px; /* Limits the container width on very large screens */
+    margin: auto; /* Centers the container on the page */
+    overflow: hidden; /* Ensures no content overflows rounded corners */
+}
+
+/* Wrapper for the image */
+.card-image-wrapper {
+    flex: 1; /* Allows the image wrapper to grow and shrink proportionally */
+    min-width: 100px; /* Ensures the image section doesn't become too narrow */
+}
+
+/* Makes the image responsive and ensures it fills its container */
+.card-image-wrapper img {
+    max-width: 500px; /* Image will not exceed its container's width */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; /* Removes extra space below the image */
+    object-fit: cover; /* Ensures the image covers its container area */
+    float:left;
+}
+
+/* Wrapper for the text content */
+.card-content-wrapper {
+    flex: 2; /* Allows the text wrapper to take up more space than the image */
+    padding: 2rem;
+}
+
+/* Styles for the heading and paragraphs */
+.card-content-wrapper h2 {
+    margin-top: 0;
+}
+
+/*
+ * Media query for responsiveness:
+ * When the screen width is 768px or less, the container's children will stack vertically.
+ */
+@media (max-width: 768px) {
+    .card-image-wrapper,
+    .card-content-wrapper {
+        flex: 100%; /* Each item takes up the full width */
+    }
+
+    .card-content-wrapper {
+        padding: 1.5rem;
+    }
+}
+/*footer*/
+/* Footer Container Styling */
+:root {
+   
+    --insta-color: #E4405F;
+    --fb-color: #3b5998;
+    --whatsapp-color: #25D366;
+}
+.site-footer {
+    background-color: white;
+    padding:15px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows sections to wrap on smaller screens */
+    justify-content: space-around;
+    max-width: 1200px;
+    background-color: white;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1 1 200px; /* Flex-grow, flex-shrink, flex-basis */
+    margin-bottom: 20px;
+}
+
+.footer-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: black;
+    padding-bottom: 5px;
+}
+
+.footer-list {
+    list-style: none;
+    color:grey;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+     color:grey;
+     font-size: 24px;
+     line-height: 1.6;
+}
+
+.footer-list a {
+    color: var(--footer-link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+    color: grey;
+}
+
+/* Social Media Icons Styling */
+.social-icons {
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-5px);
+}
+
+.social-icon.instagram {
+    background-color: var(--insta-color);
+}
+
+.social-icon.facebook {
+    background-color: var(--fb-color);
+}
+
+.social-icon.whatsapp {
+    background-color: var(--whatsapp-color);
+}
+
+/* Footer Bottom Styling */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #4a627a;
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: var(--footer-link-color);
+}
+
+/* Responsive Design using Media Queries */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Stacks sections vertically on smaller screens */
+        text-align: center;
+    }
+
+    .footer-section {
+        flex-basis: auto;
+    }
+
+    .footer-title {
+        border-bottom: none;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+/*footer-bottom*/
+/* Footer Container Styling */
+.footer-container1 {
+    display: flex; /* Establishes a flexbox layout */
+    justify-content: space-between; /* Pushes items to the far ends */
+    align-items: center; /* Vertically aligns items in the middle */
+    padding: 20px;
+    background-color: white; /* Dark background color */
+    color: black; /* Light text color */
+    flex-wrap: wrap; /* Allows items to wrap onto a new line if needed */
+}
+
+/* Footer Left Section (Title) */
+.footer-left {
+    margin-right: 20px; /* Adds space between the title and image on large screens */
+}
+
+.footer-title {
+    font-size: 1.7rem;
+    padding: 30px;
+}
+
+/* Footer Right Section (Image) */
+.footer-image {
+    text-align: center;
+    max-width: 800px; /* Sets a maximum width for the image */
+    height: auto; /* Maintains the image's aspect ratio */
+}
+
+/* Media Query for Mobile and Small Screens */
+@media (max-width: 600px) {
+    .footer-container1 {
+        flex-direction: column; /* Stacks items vertically */
+        text-align: center; /* Centers the text */
+        gap: 15px; /* Adds space between the title and image */
+    }
+
+    .footer-left {
+        margin-right: 0;
+    }
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo"> <img src="images/logo1.png" alt="Company Logo"></a>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="service.html" class="active">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="project.html">Project</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <div class="search-box">
+             <a href="search.html"><input type="text" placeholder="Search..."></a>   
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <a href="signup.html" class="icon-link"><i class="fas fa-user-plus signup-icon"></i></a>
+        </div>
+        
+        <a href="javascript:void(0);" class="menu-icon" onclick="toggleNavbar()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </nav>
+
+    <div class="full-screen-container">  
+    </div>
+    <div class="centered-paragraph1">
+        <p>
+           <b>"From start to shine.
+           <br>Our work speaks through spotless results."</b>
+        </p>
+    </div>
+
+     <div class="title-container">
+        <h1>Residential Cleaning </h1>
+    </div>
+
+    <div class="container">
+  <div class="column">
+    <h3 class="title">Client</h3>
+    <p class="subtitle">The Alvarez Family</p>
+  </div>
+  <div class="column">
+    <h3 class="title">Location</h3>
+    <p class="subtitle">Single-Family Home</p>
+  </div>
+  <div class="column">
+    <h3 class="title">Service Type</h3>
+    <p class="subtitle">One-Time Deep Cleaning</p>
+  </div>
+  <div class="column">
+    <h3 class="title">Duration</h3>
+    <p class="subtitle">8 Hours (Team of 4 Professionals)</p>
+  </div>
+</div>
+
+
+    <div class="container-1">
+        <div class="item">
+            <h3>BEFORE</h3>
+            <img src="images/pr2.jpg"Description of first image">
+        </div>
+        <div class="item">
+            <h3>AFTER</h3>
+            <img src="images/pr3.jpg" alt="Description of second image">
+        </div>
+    </div>
+
+    <div class="container-2">
+    <div class="left-side">
+        <h1>Project Overview</h1>
+        <p>The Alvarez family, a busy household with two young children and a  large dog, reached out for a one- time deep cleaning service to prepare their home for a family reunion. Over time, regular cleaning tasks had fallen behind due to their demanding schedules, resulting in noticeable dirt, grime, and clutter accumulation in key areas.</p>
+    </div>
+    <div class="right-side">
+        <div class="image-column1">
+            <img src="images/pr4.jpg" alt="Service Image 1" >   
+        </div>
+    </div>
+</div>
+
+ <div class="container-3">
+        <div class="column left-col">
+            <h2 class="centered-title">Challenges</h2>
+            <ul>
+                <li>Cluttered space with poor organization</li>
+                <li>Outdated or mismatched furniture</li>
+                <li>Dull, stained, or damaged walls</li>
+                <li>Insufficient or harsh lighting</li>
+                <li>Worn-out bedding, curtains, or rugs</li>
+                <li>Lack of personal style or warmth</li>
+            </ul>
+        </div>
+
+        <!-- This empty column creates the space in the center -->
+        <div class="column center-col"></div>
+
+        <div class="column right-col">
+            <h2 class="centered-title">Solutions</h2>
+            <ul>
+                <li>Declutter and introduce smart storage (under- bed drawers, shelves,multipurpose furniture) </li>
+                <li>Repaint, refinish, or replace key furniture pieces for a cohesive look</li>
+                <li>Apply fresh paint or wallpaper to brighten and refresh the walls</li>
+                <li>Install layered  lighting: ceiling lights, bedside lamps and ambient accents</li>
+                <li>Replace textiles with coordinated, modern bedding, curtains, and rugs </li>
+                <li>Add decor like artwork, plants, mirrors, or personal touches to bring the room to life</li>
+            </ul>
+
+        </div>
+    </div>
+
+     <div class="container-4">
+        <div class="left-column">
+            <div class="content-wrapper">
+                <h1>Our service</h1>
+                <p>
+                    "Absolutely love this service. They're prompt, thorough, and friendly. I can trust them to clean my home exactly how I want it. Plus, they're afforable and use safe, green products."
+
+                </p>
+                <p>John Alvarez</p>
+            </div>
+        </div>
+        <div class="right-column">
+            <img src="images/pr5.jpg" alt="Description of the image">
+        </div>
+    </div>
+
+     <div class="card-container">
+        <div class="card-image-wrapper">
+            <img src="images/logo2.png" alt="Placeholder image">
+        </div>
+    </div>
+
+     <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Company Info Section -->
+            <div class="footer-section company-info">
+                <h3 class="footer-title">Company</h3>
+                <ul class="footer-list">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blueshine corporate</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Team</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Us Section -->
+            <div class="footer-section contact-us">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-list">
+                    <li>Help & Support</li>
+                    <li>Partner with us</li>
+                    <li>Ride with us</li>
+                    <li><a href="#"></a></li>
+                </ul>
+            </div>
+
+            <!-- Available In Section -->
+            <div class="footer-section available-in">
+                <h3 class="footer-title">Available In</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Coimbatore</a></li>
+                    <li><a href="#">Bengaluru</a></li>
+                    <li><a href="#">Chennai</a></li>
+                    <li><a href="#">Kolkata</a></li>
+                </ul>
+            </div>
+
+            <!-- Legal Section -->
+            <div class="footer-section legal">
+                <h3 class="footer-title">Legal</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Information Section -->
+            <div class="footer-section information">
+                <h3 class="footer-title">Information</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Location</a></li>
+                    <li><a href="#">Email</a></li>
+                    <li><a href="#">Social Media</a></li>
+                </ul>
+                <!-- Social Media Section -->
+            <div class="footer-section social-icons">
+        
+                <div class="social-links">
+                    <a href="https://www.instagram.com" class="social-icon instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" class="social-icon facebook" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.whatsapp.com" class="social-icon whatsapp" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            </div>   
+        </div>   
+    </footer>
+       <footer class="footer-container1">
+        <div class="footer-left">
+            <span class="footer-title">For Better experience , download the app now</span>
+        </div>
+        <div class="footer-right">
+            <img src="images/fi1.png" alt="Footer Logo" class="footer-image">
+        </div>
+    </footer>
+    </body>
+    </html>

@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    *{
+  font-family: 'Roboto', sans-serif;
+}
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#0056B3;
+    padding: 10px 20px;
+    color: black;
+    position: relative;
+    flex-wrap: wrap; 
+}
+
+/* Logo */
+.logo {
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Style the logo image */
+.navbar a img {
+  width: 200px; /* Set a specific width */
+  height: auto; /* Maintain the aspect ratio */
+  display: block; /* Make the image a block-level element for better control */
+}
+
+/* For better responsiveness on smaller screens */
+@media (max-width: 768px) {
+  .navbar a img {
+    width: 120px;
+  }
+}
+/* Nav Links - Center Alignment */
+.nav-links {
+    display: flex;
+    list-style: none;
+    flex-grow: 1; /* Allows links to take up available space */
+    justify-content: center;
+    padding: 0 20px; /* Add some padding on wider screens */
+}
+
+.nav-links li a {
+    color: black;
+    text-decoration: none;
+    font-size: 1.4rem;
+    padding: 14px 16px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    
+    color:white;
+}
+
+/* Right side icons and search box */
+.nav-icons {
+    display: flex;
+    align-items: center;
+}
+
+/* Search Box Styling */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    width:200px;
+    height: 30px;
+    margin-right: 15px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    color: grey;
+    outline: none;
+    padding-left: 5px;
+    width: 120px;
+    transition: width 0.3s ease-in-out;
+}
+
+.search-box input::placeholder {
+    color: #ccc;
+}
+
+.search-icon {
+    color: black;
+    padding-left:50px;
+   
+}
+
+.icon-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+/* Hamburger menu icon for mobile */
+.menu-icon {
+    display: none;
+    color:black;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* --- Responsive Behavior --- */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background-color: #444;
+    }
+
+    .nav-links.responsive {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-top: 1px solid #575757;
+    }
+    
+    .nav-links li:first-child {
+        border-top: none;
+    }
+
+    .nav-icons {
+        margin-left: auto;
+    }
+
+    .menu-icon {
+        display: block;
+        order: 1;
+    }
+
+    .search-box {
+        margin-right: 10px;
+    }
+
+    .search-box input {
+        width: 80px;
+    }
+}
+/* Full-screen container using Flexbox */
+.full-screen-container {
+    /* Set the container to take the full viewport width and height */
+    width: 100%;
+    height: 300px; 
+    
+    /* Add the background image properties */
+    background-image: url('images/about.jpg'); /* Replace with your image URL */
+    background-position: center center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+    background-size: cover; /* Scale the image to cover the entire container */
+    
+    /* Use Flexbox for centering the content */
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: flex-end; /* Align content to the bottom of the container */
+    align-items: center; /* Center content horizontally */
+    
+    /* Add some padding to prevent the text from touching the edges */
+    padding-bottom: 20px; 
+    border-radius: 20px;
+    /* Add a dark overlay for better text readability */
+    position: relative;
+}
+
+
+.centered-paragraph {
+    /* Ensure the text is above the overlay */
+    position: relative;
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    max-width: 80%; /* Ensure text doesn't get too wide on large screens */
+    margin: 20px;
+    font-weight: bold;
+   
+}
+
+/* Adjust font size for smaller screens to maintain readability */
+@media (max-width: 768px) {
+   
+    
+    .centered-paragraph {
+        font-size: 1.2rem;
+    }
+}
+/*container-1*/
+.container-1 {
+    display: flex; /* Enables flexbox for the main container */
+    flex-direction: row; /* Arranges items side-by-side by default */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Centers items vertically */
+    gap: 40px; /* Space between the left and right sides */
+    max-width: 1200px;
+    margin: 0 auto; /* Centers the container on the page */
+    padding: 20px; 
+    border-radius: 8px;
+   
+}
+
+.left-side {
+    flex: 1; /* Allows the left side to grow and take up available space */
+    padding: 20px;
+}
+
+.left-side h1 {
+    font-size: 2.5rem;
+    color: black;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.left-side p {
+    font-size: 1rem;
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.book-now-btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+    color: black;
+    background-color: #0056B3;
+    border: none;
+    font-weight: bold;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.book-now-btn:hover {
+    background-color: #0056b3;
+}
+
+.right-side {
+    flex: 1; /* Allows the right side to grow equally with the left */
+    padding: 20px;
+}
+
+.image-column1 {
+    display: flex;
+    flex-direction: row; /* Stacks the two images vertically */
+    gap: 20px; /* Provides equal spacing between the images */
+}
+
+.image-column1 img {
+    width: 300px; /* Makes images fill the width of their container */
+    height: 300px;
+    border-radius: 20px;
+    display: block; /* Removes any extra spacing under the images */
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 768px) {
+    .container-1 {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+
+    .left-side, .right-side {
+        padding: 10px;
+    }
+}
+/* The main grid container2 */
+.container-2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px; /* Optional: Sets a max width for large screens */
+    margin: 0 auto; /* Centers the container */
+}
+
+/* Styling for each image column */
+.image-column {
+    overflow: hidden; /* Ensures image doesn't overflow its container */
+    border-radius: 20px; /* Optional: Adds rounded corners */
+    
+}
+
+/* Styling for the image itself */
+.image-column img {
+    width: 100%;
+    height: auto;
+    display: block;
+     border-radius: 20px; 
+    object-fit: cover; /* Ensures images fill their container without distortion */
+    transition: transform 0.3s ease; /* Optional: Adds a hover animation */
+}
+
+/* Optional: Adds a hover effect */
+.image-column img:hover {
+    transform: scale(1.05);
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .container-2 {
+        /* On screens less than 768px, display images in a single column */
+        grid-template-columns: 1fr;
+    }
+}
+/*title-container*/
+.title-container {
+    max-width: 1800px; /* Limit container width for readability on large screens */
+    padding: 20px;
+    border-radius: 8px;
+    margin:0 auto;
+    margin: 20px; /* Add some margin for spacing on smaller screens */
+}
+
+h1 {
+    font-size: 1.8em; /* Responsive font size for title */
+    color:black;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.4rem; /* Responsive font size for paragraph */
+    line-height: 1.6;
+    color: black;
+    text-align: center;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    p {
+        font-size: 1em;
+    }
+    .title-container {
+        margin: 10px; /* Adjust margin for smaller screens */
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    p {
+        font-size: 0.9em;
+    }
+    .title-container {
+        margin: 5px;
+        padding: 10px;
+    }
+}
+/* Main container for the cards */
+.container-4 {
+    display: grid;
+    /* This creates a responsive grid that fits as many columns as possible */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px; /* Optional: Sets a maximum width for the container */
+    margin: 0 auto;   /* Centers the container on the page */
+}
+
+/* Styling for each card */
+.card1 {
+    border-radius: 12px;
+    overflow: hidden; /* Ensures content doesn't spill out of rounded corners */
+    text-align: center; /* Centers the text content inside the card */
+    display: flex;
+    flex-direction: column;
+    width:300px;
+    height: auto; /* Ensures all cards in a row have the same height */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card1:hover {
+    transform: translateY(-5px);
+}
+
+/* Styling for the card image */
+.card1 img {
+    width: 250px;
+    height: 250px; /* Adjust height as needed */
+    border-radius: 25px;
+    border: 2px solid black;
+    margin:15px;
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+
+/* Container for text content within the card */
+.card-content {
+    padding: 20px;
+    flex-grow: 1; /* Allows content to push text to the bottom if needed */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically centers the content in the card body */
+}
+
+/* Styling for the title */
+.card-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.5em;
+    color: black;
+}
+
+/* Styling for the paragraph */
+.card-content p {
+    margin: 0;
+    color: black;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Small screen adjustments */
+@media (max-width: 600px) {
+    .container-4 {
+        grid-template-columns: 1fr; /* Stacks cards in a single column */
+    }
+}
+/* Main container styles using Flexbox */
+.container-5 {
+    display: flex; /* Establishes a flex container */
+    flex-direction: row; /* Arranges children in a row for larger screens */
+    gap: 30px; /* Adds space between the left and right sections */
+    max-width: 1800px; /* Constrains the container's maximum width */
+    margin: 0 auto; /* Centers the container on the page */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Styling for the left content section */
+.left-content {
+    flex: 1;
+    text-align: left;
+}
+
+.left-content h1 {
+    font-size: 2em;
+    color: black;
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.left-content ol {
+    text-align: left;
+    padding-left: 20px; /* Adjusts the padding for the ordered list */
+}
+
+.left-content li p{
+    text-align: left;
+    margin-bottom: 20px; /* Adds space between list items */
+}
+
+/* Styling for the right image section */
+.right-images {
+    flex: 1; /* Allows this section to grow and take up available space */
+    display: flex; /* Make it a flex container to arrange image rows */
+    flex-direction: column; /* Stack image rows vertically */
+    gap: 20px; /* Space between the image rows */
+}
+
+/* Styling for a single row of images */
+.image-row {
+    display: flex; /* Arranges images side-by-side within the row */
+    gap: 20px; /* Space between images in the row */
+}
+
+/* Styling for the images themselves to ensure responsiveness */
+.image-row img {
+    width:70%; /* Images take full width of their container */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; /* Removes any extra space below the image */
+    line-height: 1.6;
+    margin-bottom: 30px;
+    border-radius: 8px; /* Adds rounded corners to images */
+}
+
+/* Responsive adjustments using a media query */
+/* The layout will switch to a single column for smaller screens (e.g., mobile) */
+@media (max-width: 768px) {
+    .container-5 {
+        flex-direction: column; /* Stacks the content and image sections vertically */
+    }
+
+    .image-row {
+        flex-direction: column; /* Stacks images in each row vertically on small screens */
+    }
+}
+.container-6 {
+    display: flex; /* Use Flexbox for a two-column layout */
+    flex-wrap: wrap; /* Allows columns to wrap onto a new line on smaller screens */
+    align-items: center; /* Aligns items vertically in the center */
+    max-width: 1800px;
+    height: auto;
+    margin: 2rem auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.content-left {
+    flex: 1; /* Allows this container to grow and take available space */
+    padding: 20px;
+}
+
+.content-left h1 {
+    margin-bottom: 1rem;
+    color: black;
+    text-align:left;
+}
+
+.content-left ul {
+    list-style-position: inside; 
+    font-size: 8px;
+}
+
+.content-left li {
+    color: black;
+    text-align:left;
+    font-size: 18px;
+}
+
+.image-right {
+    flex: 1; /* Allows this container to grow and take available space */
+    padding: 20px;
+    text-align: center; /* Centers the image */
+}
+
+.image-right img {
+    max-width: 70%; /* Makes the image responsive */
+    height: auto;
+    display: block; /* Removes extra spacing below the image */
+    border-radius: 25px;
+    margin:20px;
+    padding:20px;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .container-6 {
+        flex-direction: column; /* Stacks the content vertically for mobile */
+    }
+
+    .content-left, .image-right {
+        padding: 10px;
+    }
+}
+/* Main container for the two columns */
+.container-7 {
+    display: flex;
+    flex-wrap: wrap; /* Allows columns to wrap on smaller screens */
+    width: 90%;
+    max-width: 1800px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+/* Styling for each column */
+.column {
+    flex: 1; /* Makes columns grow equally */
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Left column with the video */
+.left-column {
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    justify-content: center;
+}
+
+/* Responsive video embed wrapper */
+.video-container {
+    position: relative;
+    width: 100%;
+    border-radius: 20px;
+    padding-top: 56.25%; 
+}
+
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 20px;
+    width: 600px;
+    height: 500px;
+}
+
+/* Right column with content */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Content within the right column */
+.content-wrapper {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 0.2em;
+    color:black;
+   
+}
+
+.subtitle {
+    font-size: 1.2em;
+    color: black;
+    font-weight: bo;
+    margin-top: 0;
+    
+}
+
+.gap-paragraph {
+    margin: 2em 0;
+}
+
+/* Styling for the submit button */
+button {
+    background-color:#0056B3 ;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.4rem;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .container-7 {
+        flex-direction: column; /* Stack columns vertically */
+    }
+
+    .column {
+        padding: 20px;
+    }
+
+    .left-column {
+        padding-bottom: 0;
+    }
+
+    .right-column {
+        padding-top: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .subtitle {
+        font-size: 1em;
+    }
+}
+.container-7-img {
+    position: relative;
+    width: 1800px;
+    height: 500px;
+    margin:0 auto;
+    overflow: hidden; /* Important for hiding any cropped image parts */
+}
+
+.responsive-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Fill the container while maintaining aspect ratio */
+    object-position: center; /* Center the image within the container */
+    display: block; /* Removes any extra space below the image */
+}
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line on smaller screens */
+
+    max-width: 1800px; /* Limits the container width on very large screens */
+    margin: auto; /* Centers the container on the page */
+    overflow: hidden; /* Ensures no content overflows rounded corners */
+}
+
+/* Wrapper for the image */
+.card-image-wrapper {
+    flex: 1; /* Allows the image wrapper to grow and shrink proportionally */
+    min-width: 100px; /* Ensures the image section doesn't become too narrow */
+}
+
+/* Makes the image responsive and ensures it fills its container */
+.card-image-wrapper img {
+    max-width: 500px; /* Image will not exceed its container's width */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; /* Removes extra space below the image */
+    object-fit: cover; /* Ensures the image covers its container area */
+    float:left;
+}
+
+/* Wrapper for the text content */
+.card-content-wrapper {
+    flex: 2; /* Allows the text wrapper to take up more space than the image */
+    padding: 2rem;
+}
+
+/* Styles for the heading and paragraphs */
+.card-content-wrapper h2 {
+    margin-top: 0;
+}
+
+/*
+ * Media query for responsiveness:
+ * When the screen width is 768px or less, the container's children will stack vertically.
+ */
+@media (max-width: 768px) {
+    .card-image-wrapper,
+    .card-content-wrapper {
+        flex: 100%; /* Each item takes up the full width */
+    }
+
+    .card-content-wrapper {
+        padding: 1.5rem;
+    }
+}
+/*footer*/
+/* Footer Container Styling */
+:root {
+   
+    --insta-color: #E4405F;
+    --fb-color: #3b5998;
+    --whatsapp-color: #25D366;
+}
+.site-footer {
+    background-color: white;
+    padding:15px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows sections to wrap on smaller screens */
+    justify-content: space-around;
+    max-width: 1200px;
+    background-color: white;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1 1 200px; /* Flex-grow, flex-shrink, flex-basis */
+    margin-bottom: 20px;
+}
+
+.footer-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: black;
+    padding-bottom: 5px;
+}
+
+.footer-list {
+    list-style: none;
+    color:grey;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+     color:grey;
+     font-size: 24px;
+     line-height: 1.6;
+}
+
+.footer-list a {
+    color: var(--footer-link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+    color: grey;
+}
+
+/* Social Media Icons Styling */
+.social-icons {
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-5px);
+}
+
+.social-icon.instagram {
+    background-color: var(--insta-color);
+}
+
+.social-icon.facebook {
+    background-color: var(--fb-color);
+}
+
+.social-icon.whatsapp {
+    background-color: var(--whatsapp-color);
+}
+
+/* Footer Bottom Styling */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #4a627a;
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: var(--footer-link-color);
+}
+
+/* Responsive Design using Media Queries */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Stacks sections vertically on smaller screens */
+        text-align: center;
+    }
+
+    .footer-section {
+        flex-basis: auto;
+    }
+
+    .footer-title {
+        border-bottom: none;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+/*footer-bottom*/
+/* Footer Container Styling */
+.footer-container1 {
+    display: flex; /* Establishes a flexbox layout */
+    justify-content: space-between; /* Pushes items to the far ends */
+    align-items: center; /* Vertically aligns items in the middle */
+    padding: 20px;
+    background-color: white; /* Dark background color */
+    color: black; /* Light text color */
+    flex-wrap: wrap; /* Allows items to wrap onto a new line if needed */
+}
+
+/* Footer Left Section (Title) */
+.footer-left {
+    margin-right: 20px; /* Adds space between the title and image on large screens */
+}
+
+.footer-title {
+    font-size: 1.7rem;
+    padding: 30px;
+}
+
+/* Footer Right Section (Image) */
+.footer-image {
+    text-align: center;
+    max-width: 800px; /* Sets a maximum width for the image */
+    height: auto; /* Maintains the image's aspect ratio */
+}
+
+/* Media Query for Mobile and Small Screens */
+@media (max-width: 600px) {
+    .footer-container1 {
+        flex-direction: column; /* Stacks items vertically */
+        text-align: center; /* Centers the text */
+        gap: 15px; /* Adds space between the title and image */
+    }
+
+    .footer-left {
+        margin-right: 0;
+    }
+}
+/* The "Send Now" button */
+#send-now-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #0056B3;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#send-now-btn:hover {
+    background-color: #0056b3;
+}
+
+ </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo"> <img src="images/logo1.png" alt="Company Logo"></a>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="service.html" class="active">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="project.html">Project</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <div class="search-box">
+             <a href="search.html"><input type="text" placeholder="Search..."></a> 
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <a href="signup.html" class="icon-link"><i class="fas fa-user-plus signup-icon"></i></a>
+        </div>
+        
+        <a href="javascript:void(0);" class="menu-icon" onclick="toggleNavbar()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </nav>
+
+    <div class="full-screen-container">  
+    </div>
+    <div class="centered-paragraph1">
+        <p>
+            <b>"Built on trust, driven by quality.
+           <br>We clean every space like it's our own."</b>
+        </p>
+    </div>
+
+    
+    <div class="container-1">
+    <div class="left-side">
+        <h1>About Blueshine</h1>
+        <h1>Bringing Clean, Comfort, and Care Together</h1>
+        <p>We are a team of passionate cleaning experts who take pride in delivering the highest standard of service. With years of experience in the industry, We've perfected our cleaning methods to ensure ecery job is done right.</p>
+    </div>
+    <div class="right-side">
+        <div class="image-column1">
+            <img src="images/a1.jpg" alt="Service Image 1" >   
+        </div>
+    </div>
+</div>
+
+ <div class="container-2">
+        <div class="image-column">
+            <img src="images/a2.jpg" alt="Placeholder Image 1">
+        </div>
+        <div class="image-column">
+            <img src="images/a3.jpg" alt="Placeholder Image 2">
+        </div>
+        <div class="image-column">
+            <img src="images/a4.jpg" alt="Placeholder Image 2">
+        </div>
+    </div>
+
+     <div class="title-container">
+        <h1>HOW IT WORK</h1> 
+    </div>
+
+    <div class="container-4">
+        <div class="card1">
+            <img src="images/ai1.png" alt="Placeholder Image 1">
+            <div class="card-content">
+                <h3>Select your Service</h3>
+                
+            </div>
+        </div>
+        <div class="card1">
+            <img src="images/ai2.png" alt="Placeholder Image 2">
+            <div class="card-content">
+                <h3>Provide Details</h3>
+                
+            </div>
+        </div>
+        <div class="card1">
+            <img src="images/ai3.png" alt="Placeholder Image 3">
+            <div class="card-content">
+                <h3>Get Professional Cleaner</h3>
+                
+            </div>
+        </div>
+        <div class="card1">
+            <img src="images/ai4.png" alt="Placeholder Image 4">
+            <div class="card-content">
+                <h3>Pay securely</h3>
+            </div>
+        </div>
+        </div>
+    </div>
+
+      <div class="container-5">
+        
+        <div class="left-content">
+            <h1>Why Choose Blueshine?</h1>
+            <ol>
+                <li>
+                    <p><b>Trusted Professionals :</b>
+                     <br>Our team is fully vetted, trained, and committed to the highest standards of care.</p>
+                </li>
+                <li>
+                    <p><b>2. Spotless Results, Every Time :</b> 
+                        <br>From top to bottom, we clean with precision and pride.</p>
+                </li>
+                <li>
+                    <p><b>3. Customized Cleaning Plans :</b> 
+                    <br>Flexible services tailored to fit your schedule and needs.</p>
+                </li>
+                <li>
+                    <p><b>4. Eco-friendly Products :</b>
+                <br> Safe for your family, pets, and the environment.</p>
+                </li>
+                <li>
+                    <p><b>5. Reliable & Punctual :</b>
+                    <br> We show up on time and deliver what we promise - no shortcuts. </p>
+                </li>
+                <li>
+                    <p><b>6. Transparent Pricing :</b>
+                    <br> No hidden fees, just honest service and clear communication.</p>
+                </li>
+            </ol>
+        </div>
+        
+        <div class="right-images">
+            <div class="image-row">
+                <img src="images/a5.jpg" alt="Placeholder Image 1" width="70" height="100">
+            </div>
+            <div class="image-row">
+                <img src="images/a6.jpg" alt="Placeholder Image 3" width="100%" height="200px">  
+            </div>
+        </div>
+
+    </div>
+
+     <div class="container-2">
+        <div class="image-column">
+            <img src="images/a7.jpg" alt="Placeholder Image 1">
+        </div>
+        <div class="image-column">
+            <img src="images/a8.jpg" alt="Placeholder Image 2">
+        </div>
+        <div class="image-column">
+            <img src="images/a9.jpg" alt="Placeholder Image 2">
+        </div>
+    </div>
+
+
+    <div class="container-6">
+        <div class="content-left1">
+            <h1>Top Six Reasons to Trust Us</h1>
+            <ul>
+                <li>
+                    <p>Our eperience staff deliver impeccable results with attention to detail .</p>
+                </li>
+                <li>
+                    <p>We tailor our services to meet your unique needs and preferences.</p>
+                </li>
+                <li>
+                    <p>Safe and sustainable cleaning solutions for home and environment.</p>
+                </li>
+                <li>
+                    <p>Punctual, dependable, and fully vetted professionals you can trust.</p>
+                </li>
+                <li>
+                    <p>We're not done until you're happy - your satisfaction is our priority!</p>
+                </li>
+                <li>
+                    <p>Transparent pricing that fits your budget, with no surprises.</p>
+                </li>
+            </ul>
+        </div>
+        <div class="image-right">
+            <img src="images/h17.jpg" alt="Descriptive alt text for the image">
+        </div>
+    </div>
+
+    <div class="container-7">
+        <div class="column left-column">
+            <div class="video-container">
+                    <iframe width="500" height="500" src="https://www.youtube.com/embed/uQMWOc8Z2eM" title="Whole House Clean With Me| Cleaning Motivation| Healthy Habits" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</iframe>
+            </div>
+        </div>
+        <div class="column right-column">
+            <div class="content-wrapper">
+                <h1>Video Tour</h1>
+                <p class="subtitle">Shine Brighter with Our Expert Touch</p>
+                <p class="gap-paragraph">
+                    We are a team of passionate cleaning experts who take pride in delivering the highest standard of service. With years of experience in the industry, we've perfected our cleaning methods to ensure every job is done right.
+                </p>
+                <form>
+                   <a href="book.html"><button class="book-now-btn">Book Service Now</button></a> 
+                </form>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <div class="card-container">
+        <div class="card-image-wrapper">
+            <img src="images/logo2.png" alt="Placeholder image">
+        </div>
+    </div>
+
+     <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Company Info Section -->
+            <div class="footer-section company-info">
+                <h3 class="footer-title">Company</h3>
+                <ul class="footer-list">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blueshine corporate</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Team</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Us Section -->
+            <div class="footer-section contact-us">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-list">
+                    <li>Help & Support</li>
+                    <li>Partner with us</li>
+                    <li>Ride with us</li>
+                    <li><a href="#"></a></li>
+                </ul>
+            </div>
+
+            <!-- Available In Section -->
+            <div class="footer-section available-in">
+                <h3 class="footer-title">Available In</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Coimbatore</a></li>
+                    <li><a href="#">Bengaluru</a></li>
+                    <li><a href="#">Chennai</a></li>
+                    <li><a href="#">Kolkata</a></li>
+                </ul>
+            </div>
+
+            <!-- Legal Section -->
+            <div class="footer-section legal">
+                <h3 class="footer-title">Legal</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Information Section -->
+            <div class="footer-section information">
+                <h3 class="footer-title">Information</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Location</a></li>
+                    <li><a href="#">Email</a></li>
+                    <li><a href="#">Social Media</a></li>
+                </ul>
+                <!-- Social Media Section -->
+            <div class="footer-section social-icons">
+        
+                <div class="social-links">
+                    <a href="https://www.instagram.com" class="social-icon instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" class="social-icon facebook" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.whatsapp.com" class="social-icon whatsapp" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            </div>   
+        </div>   
+    </footer>
+       <footer class="footer-container1">
+        <div class="footer-left">
+            <span class="footer-title">For Better experience , download the app now</span>
+        </div>
+        <div class="footer-right">
+            <img src="images/fi1.png" alt="Footer Logo" class="footer-image">
+        </div>
+    </footer>
+     <script src="js/script.js"></script> 
+</body>
+</html>
+    </body>
+    </html>

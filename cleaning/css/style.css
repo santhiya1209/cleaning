@@ -1,0 +1,891 @@
+*{
+  font-family: 'Roboto', sans-serif;
+}
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#0056B3;
+    padding: 10px 20px;
+    color: black;
+    position: relative;
+    flex-wrap: wrap; 
+}
+
+/* Logo */
+.logo {
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Style the logo image */
+.navbar a img {
+  width: 200px; /* Set a specific width */
+  height: auto; /* Maintain the aspect ratio */
+  display: block; /* Make the image a block-level element for better control */
+}
+
+/* For better responsiveness on smaller screens */
+@media (max-width: 768px) {
+  .navbar a img {
+    width: 120px;
+  }
+}
+/* Nav Links - Center Alignment */
+.nav-links {
+    display: flex;
+    list-style: none;
+    flex-grow: 1; /* Allows links to take up available space */
+    justify-content: center;
+    padding: 0 20px; /* Add some padding on wider screens */
+}
+
+.nav-links li a {
+    color: black;
+    text-decoration: none;
+    font-size: 1.4rem;
+    padding: 14px 16px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    
+    color:white;
+}
+
+/* Right side icons and search box */
+.nav-icons {
+    display: flex;
+    align-items: center;
+}
+
+/* Search Box Styling */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    width:200px;
+    height: 30px;
+    margin-right: 15px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    color: grey;
+    outline: none;
+    padding-left: 5px;
+    width: 120px;
+    transition: width 0.3s ease-in-out;
+}
+
+.search-box input::placeholder {
+    color: #ccc;
+}
+
+.search-icon {
+    color: black;
+    padding-left:50px;
+   
+}
+
+.icon-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+/* Hamburger menu icon for mobile */
+.menu-icon {
+    display: none;
+    color:black;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* --- Responsive Behavior --- */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background-color: #444;
+    }
+
+    .nav-links.responsive {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-top: 1px solid #575757;
+    }
+    
+    .nav-links li:first-child {
+        border-top: none;
+    }
+
+    .nav-icons {
+        margin-left: auto;
+    }
+
+    .menu-icon {
+        display: block;
+        order: 1;
+    }
+
+    .search-box {
+        margin-right: 10px;
+    }
+
+    .search-box input {
+        width: 80px;
+    }
+}
+/* Full-screen container using Flexbox */
+.full-screen-container {
+    /* Set the container to take the full viewport width and height */
+    width: 100%;
+    height: 300px; 
+    
+    /* Add the background image properties */
+    background-image: url('images/h1.jpg'); /* Replace with your image URL */
+    background-position: center center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+    background-size: cover; /* Scale the image to cover the entire container */
+    
+    /* Use Flexbox for centering the content */
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: flex-end; /* Align content to the bottom of the container */
+    align-items: center; /* Center content horizontally */
+    
+    /* Add some padding to prevent the text from touching the edges */
+    padding-bottom: 20px; 
+    
+    /* Add a dark overlay for better text readability */
+    position: relative;
+}
+
+
+.centered-paragraph {
+    /* Ensure the text is above the overlay */
+    position: relative;
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    max-width: 80%; /* Ensure text doesn't get too wide on large screens */
+    margin: 20px;
+    font-weight: bold;
+   
+}
+
+/* Adjust font size for smaller screens to maintain readability */
+@media (max-width: 768px) {
+    .centered-paragraph {
+        font-size: 1.2rem;
+    }
+}
+/*container-1*/
+.container-1 {
+    display: flex; /* Enables flexbox for the main container */
+    flex-direction: row; /* Arranges items side-by-side by default */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Centers items vertically */
+    gap: 40px; /* Space between the left and right sides */
+    max-width: 1800px;
+    margin: 0 auto; /* Centers the container on the page */
+    padding: 20px; 
+    border-radius: 8px;
+   
+}
+
+.left-side {
+    flex: 1; /* Allows the left side to grow and take up available space */
+    padding: 20px;
+}
+
+.left-side h1 {
+    font-size: 2.5rem;
+    color: black;
+    font-weight: 900;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.left-side p {
+    font-size: 1rem;
+    color: black;
+    line-height: 1.6;
+     text-align: left;
+    margin-bottom: 20px;
+}
+
+.book-now-btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+    color: black;
+    background-color: #0056B3;
+    border: none;
+    font-weight: bold;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    margin: 0 auto;
+}
+
+.book-now-btn:hover {
+    background-color: #0056b3;
+}
+
+.right-side {
+    flex: 1; /* Allows the right side to grow equally with the left */
+    padding: 20px;
+}
+
+.image-column1 {
+    display: flex;
+    flex-direction: row; /* Stacks the two images vertically */
+    gap: 20px; /* Provides equal spacing between the images */
+}
+
+.image-column1 img {
+    width: 300px; /* Makes images fill the width of their container */
+    height: 300px;
+    border-radius: 20px;
+    display: block; /* Removes any extra spacing under the images */
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 768px) {
+    .container-1 {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+    }
+
+    .left-side, .right-side {
+        padding: 10px;
+    }
+}
+/* The main grid container2 */
+.container-2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px; /* Optional: Sets a max width for large screens */
+    margin: 0 auto; /* Centers the container */
+}
+
+/* Styling for each image column */
+.image-column {
+    overflow: hidden; /* Ensures image doesn't overflow its container */
+    border-radius: 20px; /* Optional: Adds rounded corners */
+    
+}
+
+/* Styling for the image itself */
+.image-column img {
+    width: 100%;
+    height: auto;
+    display: block;
+     border-radius: 20px; 
+    object-fit: cover; /* Ensures images fill their container without distortion */
+    transition: transform 0.3s ease; /* Optional: Adds a hover animation */
+}
+
+/* Optional: Adds a hover effect */
+.image-column img:hover {
+    transform: scale(1.05);
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .container-2 {
+        /* On screens less than 768px, display images in a single column */
+        grid-template-columns: 1fr;
+    }
+}
+/*title-container*/
+.title-container {
+    max-width: 1800px; /* Limit container width for readability on large screens */
+    padding: 20px;
+    border-radius: 8px;
+    margin:0 auto;
+    margin: 20px; /* Add some margin for spacing on smaller screens */
+}
+
+h1 {
+    font-size: 1.6em; /* Responsive font size for title */
+    color:black;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.4rem; /* Responsive font size for paragraph */
+    line-height: 1.6;
+    color: black;
+    text-align: center;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    p {
+        font-size: 1em;
+    }
+    .title-container {
+        margin: 10px; /* Adjust margin for smaller screens */
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    p {
+        font-size: 0.9em;
+    }
+    .title-container {
+        margin: 5px;
+        padding: 10px;
+    }
+}
+/*container-3*/
+/* Container for the three cards */
+.container-3 {
+    display: grid;
+    /* This creates a 3-column layout that becomes 1 column on small screens */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Gap between the cards */
+    max-width: 1200px;
+    width: 100%;
+    margin:0 auto;
+}
+
+/* Styling for each individual card */
+.card {
+    
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* Styling for the image within the card */
+.card img {
+    max-width: 100%;
+    height: 300px;
+    border-radius: 20px;
+    display: block; /* Removes extra space below the image */
+}
+
+/* Styling for the title under the image */
+.card h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding: 0 15px;
+    color: black;
+    text-align: left;
+    font-size: 1.4rem;
+
+}
+
+/* Styling for the paragraph below the title */
+.card p {
+    padding: 0 15px 20px;
+    color: black;
+    line-height: 1.6;
+    text-align: left;
+     font-size: 1.2rem;
+
+
+}
+/* Main container for the cards */
+.container-4 {
+    display: grid;
+    /* This creates a responsive grid that fits as many columns as possible */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px; /* Optional: Sets a maximum width for the container */
+    margin: 0 auto;   /* Centers the container on the page */
+}
+
+/* Styling for each card */
+.card1 {
+    border-radius: 12px;
+    overflow: hidden; /* Ensures content doesn't spill out of rounded corners */
+    text-align: center; /* Centers the text content inside the card */
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Ensures all cards in a row have the same height */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card1:hover {
+    transform: translateY(-5px);
+}
+
+/* Styling for the card image */
+.card1 img {
+    width: 250px;
+    height: 250px; /* Adjust height as needed */
+    border-radius: 25px;
+    border: 2px solid black;
+    margin:15px;
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+
+/* Container for text content within the card */
+.card-content {
+    padding: 20px;
+    flex-grow: 1; /* Allows content to push text to the bottom if needed */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically centers the content in the card body */
+}
+
+/* Styling for the title */
+.card-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.5em;
+    color: black;
+}
+
+/* Styling for the paragraph */
+.card-content p {
+    margin: 0;
+    color: black;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Small screen adjustments */
+@media (max-width: 600px) {
+    .container-4 {
+        grid-template-columns: 1fr; /* Stacks cards in a single column */
+    }
+}
+.container-5 {
+    display: flex; /* Use Flexbox for a two-column layout */
+    flex-wrap: wrap; /* Allows columns to wrap onto a new line on smaller screens */
+    align-items: center; /* Aligns items vertically in the center */
+    max-width: 1800px;
+    height: auto;
+    margin: 2rem auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.content-left {
+    flex: 1; /* Allows this container to grow and take available space */
+    padding: 20px;
+}
+
+.content-left h1 {
+    margin-bottom: 1rem;
+    color: black;
+    text-align:left;
+}
+
+.content-left ul {
+    list-style-position: inside; 
+    font-size: 8px;
+    text-align: left;
+}
+
+.content-left li {
+    color: black;
+    text-align:left;
+    font-size: 18px;
+    text-align: left;
+}
+
+.image-right {
+    flex: 1; /* Allows this container to grow and take available space */
+    padding: 20px;
+    text-align: center; /* Centers the image */
+}
+
+.image-right img {
+    max-width: 70%; /* Makes the image responsive */
+    height: auto;
+    display: block; /* Removes extra spacing below the image */
+    border-radius: 25px;
+    margin:20px;
+    padding:20px;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .container-5 {
+        flex-direction: column; /* Stacks the content vertically for mobile */
+    }
+
+    .content-left, .image-right {
+        padding: 10px;
+    }
+}
+/* Main container for the two columns */
+.container-6 {
+    display: flex;
+    flex-wrap: wrap; /* Allows columns to wrap on smaller screens */
+    width: 90%;
+    max-width: 1800px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+/* Styling for each column */
+.column {
+    flex: 1; /* Makes columns grow equally */
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Left column with the video */
+.left-column {
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    justify-content: center;
+}
+
+/* Responsive video embed wrapper */
+.video-container {
+    position: relative;
+    width: 100%;
+    border-radius: 20px;
+    padding-top: 56.25%; 
+}
+
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 20px;
+    width: 600px;
+    height: 500px;
+}
+
+/* Right column with content */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Content within the right column */
+.content-wrapper {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 0.2em;
+    color:black;
+   
+}
+
+.subtitle {
+    font-size: 1.2em;
+    color: black;
+    font-weight: bo;
+    margin-top: 0;
+    
+}
+
+.gap-paragraph {
+    margin: 2em 0;
+}
+button {
+    background-color:#0056B3 ;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.4rem;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .container-6 {
+        flex-direction: column; /* Stack columns vertically */
+    }
+
+    .column {
+        padding: 20px;
+    }
+
+    .left-column {
+        padding-bottom: 0;
+    }
+
+    .right-column {
+        padding-top: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .subtitle {
+        font-size: 1em;
+    }
+}
+.container-7-img {
+    position: relative;
+    width: 1800px;
+    height: 500px;
+    margin:0 auto;
+    overflow: hidden; /* Important for hiding any cropped image parts */
+}
+
+.responsive-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Fill the container while maintaining aspect ratio */
+    object-position: center; /* Center the image within the container */
+    display: block; /* Removes any extra space below the image */
+}
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line on smaller screens */
+
+    max-width: 1800px; /* Limits the container width on very large screens */
+    margin: auto; /* Centers the container on the page */
+    overflow: hidden; /* Ensures no content overflows rounded corners */
+}
+
+/* Wrapper for the image */
+.card-image-wrapper {
+    flex: 1; /* Allows the image wrapper to grow and shrink proportionally */
+    min-width: 100px; /* Ensures the image section doesn't become too narrow */
+}
+
+/* Makes the image responsive and ensures it fills its container */
+.card-image-wrapper img {
+    max-width: 500px; /* Image will not exceed its container's width */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; /* Removes extra space below the image */
+    object-fit: cover; /* Ensures the image covers its container area */
+    float:left;
+}
+
+/* Wrapper for the text content */
+.card-content-wrapper {
+    flex: 2; /* Allows the text wrapper to take up more space than the image */
+    padding: 2rem;
+}
+
+/* Styles for the heading and paragraphs */
+.card-content-wrapper h2 {
+    margin-top: 0;
+}
+
+/*
+ * Media query for responsiveness:
+ * When the screen width is 768px or less, the container's children will stack vertically.
+ */
+@media (max-width: 768px) {
+    .card-image-wrapper,
+    .card-content-wrapper {
+        flex: 100%; /* Each item takes up the full width */
+    }
+
+    .card-content-wrapper {
+        padding: 1.5rem;
+    }
+}
+/*footer*/
+/* Footer Container Styling */
+:root {
+   
+    --insta-color: #E4405F;
+    --fb-color: #3b5998;
+    --whatsapp-color: #25D366;
+}
+.site-footer {
+    background-color: white;
+    padding:15px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows sections to wrap on smaller screens */
+    justify-content: space-around;
+    max-width: 1200px;
+    background-color: white;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1 1 200px; /* Flex-grow, flex-shrink, flex-basis */
+    margin-bottom: 20px;
+}
+
+.footer-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: black;
+    padding-bottom: 5px;
+}
+
+.footer-list {
+    list-style: none;
+    color:grey;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+     color:grey;
+     font-size: 24px;
+     line-height: 1.6;
+}
+
+.footer-list a {
+    color: var(--footer-link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+    color: grey;
+}
+
+/* Social Media Icons Styling */
+.social-icons {
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-5px);
+}
+
+.social-icon.instagram {
+    background-color: var(--insta-color);
+}
+
+.social-icon.facebook {
+    background-color: var(--fb-color);
+}
+
+.social-icon.whatsapp {
+    background-color: var(--whatsapp-color);
+}
+
+/* Footer Bottom Styling */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #4a627a;
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: var(--footer-link-color);
+}
+
+/* Responsive Design using Media Queries */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Stacks sections vertically on smaller screens */
+        text-align: center;
+    }
+
+    .footer-section {
+        flex-basis: auto;
+    }
+
+    .footer-title {
+        border-bottom: none;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+/*footer-bottom*/
+/* Footer Container Styling */
+.footer-container1 {
+    display: flex; /* Establishes a flexbox layout */
+    justify-content: space-between; /* Pushes items to the far ends */
+    align-items: center; /* Vertically aligns items in the middle */
+    padding: 20px;
+    background-color: white; /* Dark background color */
+    color: black; /* Light text color */
+    flex-wrap: wrap; /* Allows items to wrap onto a new line if needed */
+}
+
+/* Footer Left Section (Title) */
+.footer-left {
+    margin-right: 20px; /* Adds space between the title and image on large screens */
+}
+
+.footer-title {
+    font-size: 1.7rem;
+    padding: 30px;
+}
+
+/* Footer Right Section (Image) */
+.footer-image {
+    text-align: center;
+    max-width: 800px; /* Sets a maximum width for the image */
+    height: auto; /* Maintains the image's aspect ratio */
+}
+
+/* Media Query for Mobile and Small Screens */
+@media (max-width: 600px) {
+    .footer-container1 {
+        flex-direction: column; /* Stacks items vertically */
+        text-align: center; /* Centers the text */
+        gap: 15px; /* Adds space between the title and image */
+    }
+
+    .footer-left {
+        margin-right: 0;
+    }
+}
